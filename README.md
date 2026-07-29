@@ -8,10 +8,11 @@ Construyo sitios web, bots de WhatsApp con IA y sistemas de gestión para negoci
 
 ### 🚀 En qué ando
 
+- **[Portafolio personal](https://github.com/danielcfell/personalWeb)** — Next.js, TypeScript, Tailwind y Three.js.
 - **[NorteWeb](https://github.com/danielcfell/norteweb)** — Mi estudio de desarrollo. Next.js + TypeScript, con SEO local y JSON-LD para posicionar en la provincia de Carchi.
 - **[LabX](https://github.com/danielcfell/labx)** — Plataforma de citas, turnos y facturación para consultorios y laboratorios en Ecuador. Python.
 - **[Psicología Para Ti](https://github.com/danielcfell/WebPage-PsicologiaParaTiEc)** — Landing page para consultorio psicológico en Quito. Next.js + React, optimizada para SEO.
-- **[Portafolio personal](https://github.com/danielcfell/personalWeb)** — Next.js, TypeScript, Tailwind y Three.js.
+
 
 ---
 
