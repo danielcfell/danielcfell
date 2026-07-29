@@ -46,4 +46,4 @@ Aprendo construyendo. Si sale algo interesante, termina en este perfil.
 
 📧 **danielcfell98@gmail.com**
 💬 **[WhatsApp +593 95 894 8115](https://wa.me/593958948115)**
-🌐 **[norteweb](https://04tech.vercel.app)**
+🌐 **[Portafolio](https://danielsc-portafolio.vercel.app)**
